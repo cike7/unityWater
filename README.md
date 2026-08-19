@@ -1,3 +1,5 @@
+
+
 # UnityWaveEquation
 
 Unity下实现<strong>二维波方程可互动水面+实时焦散+实时水下体积光效果</strong>:
@@ -23,3 +25,5 @@ Unity下实现<strong>二维波方程可互动水面+实时焦散+实时水下�
 #### 体积光：
 
 ![preview3](Doc/preview3.PNG)
+
+在示例场景中，左键可拖动物体或点击水面以产生波纹。
